@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #d72638;
+  --primary-dark: #b71f2f;
+  --accent: #c8a44d;
+  --bg-main: #f7f7f5;
+  --surface: #ffffff;
+  --surface-soft: #f3f3f0;
+  --text-main: #121212;
+  --text-muted: #4f4f4f;
+  --border: #dfdfd7;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+.story-shell {
+  background:
+    linear-gradient(180deg, #ffffff 0%, #f7f7f5 100%);
+}
+
+.story-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.story-chip {
+  background: #ffffff;
+  color: #1f1f1f;
+  padding: 8px 16px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+  border: 1px solid var(--border);
+}
+
+.story-chip:hover {
+  background: #fff7e3;
+  color: #111111;
+  border-color: #cfb16b;
+}
+
+.story-chip-active {
+  background: #d72638;
+  color: #ffffff;
+  border-color: #d72638;
+}
+
+.story-btn {
+  background-color: #d72638;
+  color: white;
+  padding: 10px 20px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  transition: all 0.3s ease;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px -1px rgba(215, 38, 56, 0.3);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.story-btn:hover:not(:disabled) {
+  background-color: #b71f2f;
+  box-shadow: 0 10px 15px -3px rgba(215, 38, 56, 0.4);
+}
+
+.story-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.story-btn:disabled {
+  background-color: #e2e8f0;
+  color: #94a3b8;
+  cursor: not-allowed;
+  box-shadow: none;
+  opacity: 1; /* Reset opacity if it was used elsewhere */
+}
+
+.story-btn-secondary {
+  background-color: white;
+  color: #121212;
+  padding: 10px 20px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  transition: all 0.3s ease;
+  border: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.story-btn-secondary:hover {
+  background-color: #fff7e3;
+}
+
+.leaflet-container {
+  font-family: 'Inter', sans-serif;
+  background-color: #f2f2ef !important;
+}
+
+/* Scrollbar Styles */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Component Overlays */
+.glass-panel {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Global style direction: no rounded corners, no glass look */
+* {
+  border-radius: 0 !important;
+}
+
+.dark-panel {
+  background: #121212;
+  border: 1px solid #2a2a2a;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
+}
+
+.story-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.story-panel {
+  background: #faf8f3;
+  border: 1px solid var(--border);
+  padding: 12px;
+}
